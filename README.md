@@ -51,6 +51,23 @@ It combines:
 
 ---
 
+## 📜 Project History
+
+Deep Sync Framework was first developed and publicly launched on **20 December 2024**.
+
+The framework has continued to evolve through multiple versions.
+
+### Release Milestones
+
+| Version | Date | Milestone |
+|---|---|---|
+| v1 | 20 December 2024 | First Public Launch |
+| v5.0.1 | 5 April 2026 | Public Release |
+| v5.0.3 | 1 November 2026 | Latest Stable Release |
+
+**Original v1 Project:** [Deep Sync PHP Framework v1](https://github.com/deepakgaikwad2044/Deep-sync-php-framework-v.1)
+
+---
 # ✨ Features
 
 ## 🧱 Core Architecture
